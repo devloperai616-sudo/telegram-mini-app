@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telegram Mini App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <p class="badge">Mini App</p>
+        <h1 id="title">سلام 👋</h1>
+        <p id="username" class="muted">در حال شناسایی کاربر...</p>
+      </header>
+
+      <section class="card">
+        <h2>عملیات سریع</h2>
+        <p class="muted">برای تست ارتباط با دکمه اصلی تلگرام، روی دکمه زیر بزنید.</p>
+        <button id="increment" class="btn">افزایش شمارنده</button>
+        <p class="counter">شمارنده: <strong id="count">0</strong></p>
+      </section>
+
+      <section class="card">
+        <h2>اطلاعات محیط</h2>
+        <ul id="meta"></ul>
+      </section>
+
+      <section class="card">
+        <h2>وضعیت بک‌اند</h2>
+        <p id="backend-status" class="muted">در حال بررسی...</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
